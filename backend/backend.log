@@ -1,0 +1,205 @@
+[dotenv@17.3.1] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Attempting to connect to MongoDB...
+Trying local MongoDB...
+MongoDB Connected: localhost
+Database: piksora
+
+PIKSORA Server running on http://localhost:5000
+API: http://localhost:5000/api
+
+Default Admin Login:
+Email: admin@piksora.com
+Password: admin123
+2026-03-28T21:19:25.610Z - GET /api/hero
+2026-03-28T21:19:25.620Z - GET /api/services
+2026-03-28T21:19:25.622Z - GET /api/why-choose-us
+Client connected: eNxPp8_q14gEspVnAAAB
+2026-03-28T21:19:25.696Z - GET /api/hero
+2026-03-28T21:19:25.698Z - GET /api/why-choose-us
+2026-03-28T21:19:25.699Z - GET /api/services
+2026-03-28T21:19:32.354Z - POST /api/admin/login
+
+=== LOGIN ATTEMPT ===
+Request body: { email: 'admin@piksora.com', password: 'admin123' }
+Looking for admin with email: admin@piksora.com
+Admin found: {
+  id: new ObjectId('69c843a71b6c2dd11a3a7ea5'),
+  email: 'admin@piksora.com',
+  username: 'admin',
+  passwordHash: '$2b$10$x4ofl4fUfkLT1WRo2gYZ1.vRBOJIk7Z00zSaJsgEv0LwHAOR0aNyC'
+}
+
+--- Password Comparison ---
+Input password: admin123
+Stored hash: $2b$10$x4ofl4fUfkLT1WRo2gYZ1.vRBOJIk7Z00zSaJsgEv0LwHAOR0aNyC
+bcrypt.compare result: true
+admin.matchPassword result: true
+
+✅ Login successful!
+Token generated: eyJhbGciOiJIUzI1NiIs...
+2026-03-28T21:19:32.566Z - GET /api/services
+2026-03-28T21:19:32.568Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:32.574Z - GET /api/messages/stats/overview
+2026-03-28T21:19:32.582Z - GET /api/portfolio
+2026-03-28T21:19:32.594Z - GET /api/services
+2026-03-28T21:19:32.597Z - GET /api/portfolio
+2026-03-28T21:19:32.628Z - GET /api/messages/stats/overview
+2026-03-28T21:19:32.632Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:34.709Z - GET /api/hero
+2026-03-28T21:19:34.714Z - GET /api/hero
+2026-03-28T21:19:35.382Z - GET /api/services
+2026-03-28T21:19:35.384Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:35.388Z - GET /api/messages/stats/overview
+2026-03-28T21:19:35.390Z - GET /api/portfolio
+2026-03-28T21:19:35.399Z - GET /api/services
+2026-03-28T21:19:35.416Z - GET /api/portfolio
+2026-03-28T21:19:35.419Z - GET /api/messages/stats/overview
+2026-03-28T21:19:35.424Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:35.773Z - GET /api/services
+2026-03-28T21:19:35.778Z - GET /api/services
+2026-03-28T21:19:37.379Z - GET /api/hero
+2026-03-28T21:19:37.384Z - GET /api/hero
+2026-03-28T21:19:37.893Z - GET /api/services
+2026-03-28T21:19:37.895Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:37.901Z - GET /api/messages/stats/overview
+2026-03-28T21:19:37.903Z - GET /api/portfolio
+2026-03-28T21:19:37.906Z - GET /api/services
+2026-03-28T21:19:37.915Z - GET /api/portfolio
+2026-03-28T21:19:37.925Z - GET /api/messages/stats/overview
+2026-03-28T21:19:37.928Z - GET /api/bookings/stats/overview
+2026-03-28T21:19:38.661Z - GET /api/services
+2026-03-28T21:19:38.667Z - GET /api/services
+2026-03-28T21:20:28.001Z - POST /api/services
+Socket event emitted: serviceCreated { id: new ObjectId('69c8461c71473fe66cbd85d1') }
+2026-03-28T21:20:28.019Z - GET /api/services
+2026-03-28T21:20:28.273Z - POST /api/services
+Create service error: ValidationError: Service validation failed: title: Service title is required, description: Service description is required
+    at model.validate (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\document.js:2864:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:390:7)
+    at async model.save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:664:5)
+    at async Function.create (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:2751:5)
+    at async C:\Users\ritik sharma\piksora\backend\routes\serviceRoutes.js:49:21 {
+  errors: {
+    title: ValidatorError: Service title is required
+        at SchemaString.doValidate (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\schemaType.js:1432:13)
+        at model.validate (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\document.js:2842:20)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async model.$__save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:390:7)
+        at async model.save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:664:5)
+        at async Function.create (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:2751:5)
+        at async C:\Users\ritik sharma\piksora\backend\routes\serviceRoutes.js:49:21 {
+      properties: [Object],
+      kind: 'required',
+      path: 'title',
+      value: '',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    description: ValidatorError: Service description is required
+        at SchemaString.doValidate (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\schemaType.js:1432:13)
+        at model.validate (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\document.js:2842:20)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async model.$__save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:390:7)
+        at async model.save (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:664:5)
+        at async Function.create (C:\Users\ritik sharma\piksora\backend\node_modules\mongoose\lib\model.js:2751:5)
+        at async C:\Users\ritik sharma\piksora\backend\routes\serviceRoutes.js:49:21 {
+      properties: [Object],
+      kind: 'required',
+      path: 'description',
+      value: '',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    }
+  },
+  _message: 'Service validation failed'
+}
+Client disconnected: eNxPp8_q14gEspVnAAAB
+2026-03-28T21:20:40.393Z - GET /api/hero
+2026-03-28T21:20:40.395Z - GET /api/services
+2026-03-28T21:20:40.398Z - GET /api/why-choose-us
+2026-03-28T21:20:40.402Z - GET /api/hero
+2026-03-28T21:20:40.405Z - GET /api/services
+2026-03-28T21:20:40.408Z - GET /api/why-choose-us
+Client connected: 1uB_jp8UXGDeusOpAAAD
+2026-03-28T21:20:41.918Z - GET /api/services
+2026-03-28T21:20:41.926Z - GET /api/services
+2026-03-28T21:20:49.495Z - GET /api/portfolio
+2026-03-28T21:20:49.500Z - GET /api/portfolio
+2026-03-28T21:20:50.316Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:20:50.329Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:20:50.883Z - GET /api/messages
+2026-03-28T21:20:50.894Z - GET /api/messages
+2026-03-28T21:20:51.690Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:20:51.698Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:20:59.468Z - POST /api/bookings/slots
+Socket event emitted: slotsCreated { count: 10 }
+2026-03-28T21:20:59.496Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:21:08.547Z - POST /api/bookings/slots
+Socket event emitted: slotsCreated { count: 10 }
+2026-03-28T21:21:08.565Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:21:10.098Z - POST /api/bookings/slots
+Socket event emitted: slotsCreated { count: 10 }
+2026-03-28T21:21:10.116Z - GET /api/bookings/all?date=2026-03-28
+Client disconnected: 1uB_jp8UXGDeusOpAAAD
+2026-03-28T21:21:15.095Z - GET /api/services
+2026-03-28T21:21:15.100Z - GET /api/services
+Client connected: Mp3b6TxJsaIhnLdqAAAF
+2026-03-28T21:21:16.009Z - GET /api/bookings/available?date=2026-03-28
+2026-03-28T21:21:16.017Z - GET /api/bookings/available?date=2026-03-28
+2026-03-28T21:21:30.903Z - GET /api/messages
+2026-03-28T21:21:30.909Z - GET /api/messages
+2026-03-28T21:21:31.193Z - GET /api/portfolio
+2026-03-28T21:21:31.198Z - GET /api/portfolio
+2026-03-28T21:21:31.826Z - GET /api/messages
+2026-03-28T21:21:31.835Z - GET /api/messages
+2026-03-28T21:21:41.450Z - GET /api/contact
+2026-03-28T21:21:41.456Z - GET /api/contact
+2026-03-28T21:21:59.826Z - POST /api/messages
+Socket event emitted: messageReceived { id: new ObjectId('69c8467771473fe66cbd8657') }
+2026-03-28T21:22:07.050Z - GET /api/messages
+2026-03-28T21:22:07.056Z - GET /api/messages
+Client connected: PleeeXJnIiO9Vz2UAAAH
+2026-03-28T21:22:09.939Z - GET /api/portfolio
+2026-03-28T21:22:09.944Z - GET /api/portfolio
+2026-03-28T21:22:10.946Z - GET /api/contact
+2026-03-28T21:22:10.950Z - GET /api/contact
+2026-03-28T21:23:57.005Z - PUT /api/contact
+(node:37780) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-03-28T21:23:59.198Z - GET /api/messages
+2026-03-28T21:23:59.211Z - GET /api/messages
+2026-03-28T21:23:59.912Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:23:59.921Z - GET /api/bookings/all?date=2026-03-28
+2026-03-28T21:24:01.779Z - GET /api/portfolio
+2026-03-28T21:24:01.784Z - GET /api/portfolio
+2026-03-28T21:24:02.382Z - GET /api/services
+2026-03-28T21:24:02.387Z - GET /api/services
+2026-03-28T21:24:02.960Z - GET /api/hero
+2026-03-28T21:24:02.965Z - GET /api/hero
+2026-03-28T21:24:06.053Z - GET /api/services
+2026-03-28T21:24:06.060Z - GET /api/portfolio
+2026-03-28T21:24:06.062Z - GET /api/bookings/stats/overview
+2026-03-28T21:24:06.067Z - GET /api/services
+2026-03-28T21:24:06.072Z - GET /api/messages/stats/overview
+2026-03-28T21:24:06.078Z - GET /api/portfolio
+2026-03-28T21:24:06.082Z - GET /api/bookings/stats/overview
+2026-03-28T21:24:06.084Z - GET /api/messages/stats/overview
+Client disconnected: Mp3b6TxJsaIhnLdqAAAF
+2026-03-28T21:24:10.153Z - GET /api/bookings/available?date=2026-03-28
+2026-03-28T21:24:10.159Z - GET /api/bookings/available?date=2026-03-28
+Client connected: HZzViUgCRRv_lZd8AAAJ
+2026-03-28T21:24:15.215Z - GET /api/contact
+2026-03-28T21:24:15.219Z - GET /api/contact
+2026-03-28T21:24:25.668Z - GET /api/services
+2026-03-28T21:24:25.673Z - GET /api/services
+2026-03-28T21:24:26.308Z - GET /api/services
+2026-03-28T21:24:26.310Z - GET /api/hero
+2026-03-28T21:24:26.316Z - GET /api/why-choose-us
+2026-03-28T21:24:26.327Z - GET /api/services
+2026-03-28T21:24:26.328Z - GET /api/hero
+2026-03-28T21:24:26.330Z - GET /api/why-choose-us
+2026-03-28T21:24:27.053Z - GET /api/services
+2026-03-28T21:24:27.060Z - GET /api/services
+2026-03-28T21:24:27.702Z - GET /api/bookings/available?date=2026-03-28
+2026-03-28T21:24:27.710Z - GET /api/bookings/available?date=2026-03-28
